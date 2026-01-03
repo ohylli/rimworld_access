@@ -96,7 +96,8 @@ Launch RimWorld. The mod will automatically initialize and you should hear your 
 | Tab | Switch between main options and ideology presets (Ideology DLC) |
 | Enter | Select menu item |
 
-**Ideology Selection (Ideology DLC):** Full keyboard navigation with Tab to toggle between main options and preset browsing, Up/Down to navigate options.
+**Ideology Selection (Ideology DLC):** Full keyboard navigation with Tab to
+toggle between main options and preset browsing, Up/Down to navigate  options.
 
 ## Map Navigation
 
